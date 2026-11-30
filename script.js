@@ -21,123 +21,147 @@ const phone = document.getElementById("phone");
 // ==========================================
 
 const nailCategories = [
+  // ==========================================
+  // SISTEMAS
+  // ==========================================
   {
-    title: "Aurora",
-    description: "Reflejos tornasolados que cambian con la luz.",
-    bookingService: "Nail Art",
-    photos: ["aurota.jpg"]
+    type: "sistema",
+    title: "Dry manicura",
+    description: "Manicura en seco con un acabado limpio y natural.",
+    price: 280,
+    photos: ["dry manicura.png"]
   },
   {
-    title: "Efecto perlado",
-    description: "Acabado delicado con reflejos suaves e iridiscentes.",
-    bookingService: "Nail Art",
-    photos: ["acetato..png"]
+    type: "sistema",
+    title: "Dry pedicura",
+    description: "Pedicura con hidratación profunda y toallas calientes.",
+    price: 450,
+    photos: ["dry pedicura.png"]
   },
   {
-    title: "Baby Boomer",
-    description: "Degradados elegantes en tonos nude, rosa y vino.",
-    bookingService: "Nail Art",
-    photos: [
-      "babyboomer..png",
-      "babyboomer (1).png"
-    ]
-  },
-  {
-    title: "Cat Eye",
-    description: "Efecto magnético con reflejos que cambian con la luz.",
-    bookingService: "Nail Art",
-    photos: ["cat eye.png"]
-  },
-  {
-    title: "Cromados",
-    description: "Acabado tipo espejo con reflejos metálicos y mucho brillo.",
-    bookingService: "Nail Art",
-    photos: ["cromados.m.png"]
-  },
-  {
-    title: "Francés corto",
-    description: "La manicura francesa clásica para uñas cortas.",
-    bookingService: "Nail Art",
-    photos: ["francés corto.png"]
-  },
-  {
-    title: "Francés",
-    description: "Líneas limpias y un diseño clásico y atemporal.",
-    bookingService: "Nail Art",
-    photos: ["francés.png"]
-  },
-  {
-    title: "Matching",
-    description: "Diseños coordinados para manos y pies con un mismo estilo.",
-    bookingService: "Nail Art",
-    photos: ["matching.m.png"]
-  },
-  {
-    title: "Polka Dots",
-    description: "Diseños delicados con puntos y detalles minimalistas.",
-    bookingService: "Nail Art",
-    photos: ["polkadots..png"]
-  },
-  {
-    title: "Relieve",
-    description: "Detalles tridimensionales que dan volumen y textura.",
-    bookingService: "Nail Art",
-    photos: ["relieve (1).png"]
-  },
-  {
+    type: "sistema",
     title: "Gel semipermanente",
     description: "Color de larga duración con un acabado brillante y uniforme.",
     price: 350,
-    bookingService: "Gel semipermanente",
     photos: ["gelsemipermanente.png"]
   },
   {
+    type: "sistema",
+    title: "Acrílico",
+    description: "Extensiones resistentes con un acabado uniforme.",
+    price: 700,
+    photos: ["acrilico.png"]
+  },
+  {
+    type: "sistema",
     title: "Soft Gel",
     description: "Extensiones ligeras con apariencia natural y un acabado pulido.",
     price: 700,
-    bookingService: "Acrílico y Soft Gel",
     photos: ["soft gel.png"]
   },
   {
-    title: "Glitter",
-    description: "Destellos y acabados brillantes para un diseño especial.",
-    bookingService: "Nail Art",
-    photos: ["glitter.png"]
-  },
-  {
-    title: "Texturas",
-    description: "Decoraciones con volumen y detalles especiales en relieve.",
-    bookingService: "Nail Art",
-    photos: ["texturas.png"]
-  },
-  {
-    title: "Tintas de alcohol",
-    description: "Efectos artísticos con mezclas suaves de color.",
-    bookingService: "Nail Art",
-    photos: ["tintas de alcohol (cambiará el nombre).png"]
-  },
-
-  // POLYGEL: SIN CAMBIOS
-  {
+    type: "sistema",
     title: "Polygel",
     description: "Extensiones ligeras y resistentes con un acabado personalizado.",
     price: 750,
-    bookingService: "Polygel",
     photos: ["poligel2.png"]
   },
-
-  // VITAMINA: SIN CAMBIOS
   {
+    type: "sistema",
     title: "Vitamina",
     description: "Tratamiento para el cuidado de las uñas.",
     price: 100,
-    bookingService: "Vitamina",
     photos: [
       [
         "vitamina.png",
         "Botella blanca sin marca con uñas antes y después.png"
       ]
     ]
+  },
+
+  // ==========================================
+  // DISEÑOS (van encima del sistema)
+  // ==========================================
+  {
+    type: "diseño",
+    title: "Aurora",
+    description: "Reflejos tornasolados que cambian con la luz.",
+    photos: ["aurota.jpg"]
+  },
+  {
+    type: "diseño",
+    title: "Efecto perlado",
+    description: "Acabado delicado con reflejos suaves e iridiscentes.",
+    photos: ["acetato..png"]
+  },
+  {
+    type: "diseño",
+    title: "Baby Boomer",
+    description: "Degradados elegantes en tonos nude, rosa y vino.",
+    photos: [
+      "babyboomer..png",
+      "babyboomer (1).png"
+    ]
+  },
+  {
+    type: "diseño",
+    title: "Cat Eye",
+    description: "Efecto magnético con reflejos que cambian con la luz.",
+    photos: ["cat eye.png"]
+  },
+  {
+    type: "diseño",
+    title: "Cromados",
+    description: "Acabado tipo espejo con reflejos metálicos y mucho brillo.",
+    photos: ["cromados.m.png"]
+  },
+  {
+    type: "diseño",
+    title: "Francés corto",
+    description: "La manicura francesa clásica para uñas cortas.",
+    photos: ["francés corto.png"]
+  },
+  {
+    type: "diseño",
+    title: "Francés",
+    description: "Líneas limpias y un diseño clásico y atemporal.",
+    photos: ["francés.png"]
+  },
+  {
+    type: "diseño",
+    title: "Matching",
+    description: "Diseños coordinados para manos y pies con un mismo estilo.",
+    photos: ["matching.m.png"]
+  },
+  {
+    type: "diseño",
+    title: "Polka Dots",
+    description: "Diseños delicados con puntos y detalles minimalistas.",
+    photos: ["polkadots..png"]
+  },
+  {
+    type: "diseño",
+    title: "Relieve",
+    description: "Detalles tridimensionales que dan volumen y textura.",
+    photos: ["relieve (1).png"]
+  },
+  {
+    type: "diseño",
+    title: "Glitter",
+    description: "Destellos y acabados brillantes para un diseño especial.",
+    photos: ["glitter.png"]
+  },
+  {
+    type: "diseño",
+    title: "Texturas",
+    description: "Decoraciones con volumen y detalles especiales en relieve.",
+    photos: ["texturas.png"]
+  },
+  {
+    type: "diseño",
+    title: "Tintas de alcohol",
+    description: "Efectos artísticos con mezclas suaves de color.",
+    photos: ["tintas de alcohol (cambiará el nombre).png"]
   }
 ];
 
@@ -245,16 +269,13 @@ function whatsappURL(message) {
 // CARRUSEL DE DISEÑOS
 // ==========================================
 
-async function createNailGalleries() {
-  const container =
-    document.getElementById("nail-collections");
-
+async function createNailGalleries(container, categories) {
   if (!container) return;
 
-  container.textContent = "Cargando diseños...";
+  container.textContent = "Cargando...";
 
   const results = await Promise.all(
-    nailCategories.map(async category => {
+    categories.map(async category => {
       const photos = await validPhotos(category.photos);
 
       return photos.length
@@ -574,17 +595,16 @@ function updateTimes() {
     Date.UTC(year, month - 1, day)
   ).getUTCDay();
 
-  // DOMINGOS CERRADOS
+  // DOMINGOS Y LUNES CERRADOS
 
-  if (weekday === 0) {
+  if (weekday === 0 || weekday === 1) {
     setStatus(
-      "Los domingos no hay atención. Elige otro día.",
+      "Los domingos y lunes no hay atención. Elige otro día.",
       true
     );
     return;
   }
 
-  // LUNES: SOLO CON CITA PREVIA
   // MARTES A VIERNES: 10:00 - 18:00
   // SÁBADO: 09:00 - 14:00
 
@@ -600,13 +620,7 @@ function updateTimes() {
 
   timeInput.disabled = false;
 
-  if (weekday === 1) {
-    setStatus(
-      "Los lunes, consulta disponibilidad. JAE confirmará tu solicitud por WhatsApp."
-    );
-  } else {
-    setStatus("");
-  }
+  setStatus("");
 }
 
 // ==========================================
@@ -662,15 +676,6 @@ function initBookingForm() {
     const selectedDesign =
       designInput?.value.trim() || "Sin especificar";
 
-    const isMonday =
-      new Date(
-        dateInput.value + "T12:00:00"
-      ).getDay() === 1;
-
-    const mondayNote = isMonday
-      ? "\nNota: quisiera consultar la disponibilidad para el lunes."
-      : "";
-
     // MENSAJE DE WHATSAPP
 
     const message =
@@ -687,7 +692,7 @@ Horario: ${timeInput.value}
 Nombre: ${clientName.value.trim()}
 Teléfono: ${phone.value.trim()}
 
-Quedo pendiente de la confirmación de disponibilidad.${mondayNote}
+Quedo pendiente de la confirmación de disponibilidad.
 
 ¡Gracias!`;
 
@@ -934,7 +939,14 @@ async function initMenCarousel() {
 document.addEventListener(
   "DOMContentLoaded",
   () => {
-    createNailGalleries();
+    createNailGalleries(
+      document.getElementById("nail-collections"),
+      nailCategories.filter(c => c.type === "sistema")
+    );
+    createNailGalleries(
+      document.getElementById("nail-designs"),
+      nailCategories.filter(c => c.type === "diseño")
+    );
     initSterileCarousel();
     initMenCarousel();
     initBookingForm();
