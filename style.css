@@ -3074,3 +3074,31 @@ body {
     height: 20px;
   }
 }
+
+/* ==========================================
+   DISEÑOS (sección separada de los sistemas)
+========================================== */
+
+.designs-section {
+  padding: 110px 0;
+  background: var(--cream-light);
+}
+
+.designs-title {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3.4rem,5.5vw,6rem);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+
+@media (max-width: 600px) {
+  .designs-section {
+    padding: 80px 0;
+  }
+
+  .designs-title {
+    font-size: clamp(2.8rem,11vw,4rem);
+  }
+}
