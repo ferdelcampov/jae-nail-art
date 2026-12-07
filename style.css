@@ -3086,11 +3086,22 @@ body {
 
 .designs-title {
   margin: 0;
-  font-family: "Playfair Display", serif;
-  font-size: clamp(3.4rem,5.5vw,6rem);
-  font-weight: 400;
-  line-height: .98;
-  letter-spacing: -.045em;
+  display: block;
+  line-height: 1;
+}
+
+/* TÍTULO "DISEÑOS" EN PNG */
+.designs-title .designs-title-art {
+  display: block;
+  width: min(100%, 330px);
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  object-position: left center;
+  background: transparent;
+  border: none;
 }
 
 @media (max-width: 600px) {
@@ -3098,7 +3109,7 @@ body {
     padding: 80px 0;
   }
 
-  .designs-title {
-    font-size: clamp(2.8rem,11vw,4rem);
+  .designs-title .designs-title-art {
+    width: min(100%, 250px);
   }
 }
