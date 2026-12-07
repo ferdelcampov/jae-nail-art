@@ -50,7 +50,7 @@ const nailCategories = [
     title: "Acrílico",
     description: "Extensiones resistentes con un acabado uniforme.",
     price: 700,
-    photos: ["acrilico.png"]
+    photos: ["acrílico.png"]
   },
   {
     type: "sistema",
