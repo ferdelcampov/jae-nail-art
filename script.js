@@ -429,12 +429,14 @@ function setStatus(message, error = false) {
   bookingStatus.style.color = error ? "#9a3830" : "#947044";
 }
 
+
 function updateTimes() {
   if (!dateInput || !timeInput) return;
 
   timeInput.replaceChildren(
     new Option("Selecciona un horario", "")
   );
+
   timeInput.disabled = true;
 
   if (!dateInput.value) {
@@ -443,35 +445,50 @@ function updateTimes() {
   }
 
   if (dateInput.value < todayInMexico()) {
-    setStatus("Selecciona una fecha de hoy en adelante.", true);
+    setStatus(
+      "Selecciona una fecha de hoy en adelante.",
+      true
+    );
     return;
   }
 
-  const [year, month, day] = dateInput.value.split("-").map(Number);
+  const [year, month, day] =
+    dateInput.value.split("-").map(Number);
+
   const weekday = new Date(
     Date.UTC(year, month - 1, day)
   ).getUTCDay();
 
-  if (weekday === 0) {
-    setStatus("Los domingos no hay atención. Elige otro día.", true);
+  // LUNES Y DOMINGOS CERRADOS
+  if (weekday === 0 || weekday === 1) {
+
+    dateInput.value = "";
+
+    setStatus(
+      "Los lunes y domingos estamos cerrados. Selecciona otro día.",
+      true
+    );
+
     return;
   }
+
+  // MARTES A VIERNES: 10:00 - 18:00
+  // SÁBADOS: 09:00 - 14:00
 
   const first = weekday === 6 ? 9 : 10;
   const last = weekday === 6 ? 14 : 18;
 
   for (let hour = first; hour <= last; hour++) {
-    const label = String(hour).padStart(2, "0") + ":00";
-    timeInput.add(new Option(label, label));
+    const label =
+      String(hour).padStart(2, "0") + ":00";
+
+    timeInput.add(
+      new Option(label, label)
+    );
   }
 
   timeInput.disabled = false;
-
-  setStatus(
-    weekday === 1
-      ? "Lunes: consulta disponibilidad. JAE confirmará por WhatsApp."
-      : ""
-  );
+  setStatus("");
 }
 
 function initBookingForm() {
